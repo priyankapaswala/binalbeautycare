@@ -1,0 +1,289 @@
+body{
+    font-family: Arial, sans-serif;
+}
+
+.top-bar{
+    background:#ff4f81;
+    color:white;
+}
+
+.logo-color{
+    color:#ff4f81;
+}
+
+.navbar-nav .nav-link{
+    font-weight:500;
+}
+
+.navbar-nav .nav-link:hover{
+    color:#ff4f81;
+}
+
+.btn-pink{
+    background:#ff4f81;
+    color:white;
+}
+
+.btn-pink:hover{
+    background:#e63b70;
+    color:white;
+}
+
+.hero{
+    padding:80px 0;
+    background:#fff5f8;
+}
+
+.hero h1{
+    font-size:55px;
+    font-weight:bold;
+    color:#ff4f81;
+}
+
+.hero p{
+    font-size:18px;
+    margin:20px 0;
+}
+
+.text-pink{
+    color:#ff4f81;
+}
+
+.about img{
+
+    border-radius:20px;
+
+}
+
+.card{
+
+    transition:.4s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+.display-4{
+
+    font-size:55px;
+
+}
+
+/* =======================
+   Services Section
+======================= */
+
+.services{
+    background:#fff8fb;
+}
+
+.service-card{
+    border:none;
+    overflow:hidden;
+    transition:.4s;
+}
+
+.service-card img{
+    height:250px;
+    object-fit:cover;
+}
+
+.service-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0px 10px 25px rgba(0,0,0,.2);
+
+}
+
+.service-card h4{
+
+    color:#ff4f81;
+
+    font-weight:bold;
+
+}
+
+.service-card p{
+
+    color:#555;
+
+}
+
+/*=========================
+Price Section
+==========================*/
+
+.price-section{
+
+    background:#fff;
+
+}
+
+.package-card{
+
+    border:none;
+
+    border-radius:15px;
+
+    overflow:hidden;
+
+    transition:.4s;
+
+    position:relative;
+
+}
+
+.package-card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+.package-card .card-header{
+
+    background:#ff4f81;
+
+    color:#fff;
+
+    padding:20px;
+
+}
+
+.price{
+
+    color:#ff4f81;
+
+    font-size:45px;
+
+    font-weight:bold;
+
+}
+
+.offer-badge{
+
+    position:absolute;
+
+    top:15px;
+
+    right:-35px;
+
+    background:red;
+
+    color:#fff;
+
+    padding:8px 40px;
+
+    transform:rotate(45deg);
+
+    font-size:13px;
+
+    font-weight:bold;
+
+}
+
+/*=========================
+Gallery
+==========================*/
+
+.gallery{
+
+    background:#fff8fb;
+
+}
+
+.gallery-item{
+
+    overflow:hidden;
+
+    border-radius:15px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+
+}
+
+.gallery-item img{
+
+    width:100%;
+
+    height:250px;
+
+    object-fit:cover;
+
+    transition:.5s;
+
+}
+
+.gallery-item:hover img{
+
+    transform:scale(1.1);
+
+}
+
+/*=========================
+Testimonials
+==========================*/
+
+.testimonials{
+    background:#ffffff;
+}
+
+.testimonial-card{
+    transition:0.4s;
+}
+
+.testimonial-card:hover{
+    transform:translateY(-10px);
+}
+
+.client-img{
+    width:100px;
+    height:100px;
+    border-radius:50%;
+    object-fit:cover;
+    border:4px solid #ff4f81;
+}
+
+/*=========================
+Contact
+==========================*/
+
+.contact{
+
+background:#fff8fb;
+
+}
+
+/*=========================
+Footer
+==========================*/
+
+.footer{
+    background:#ff4f81;
+}
+
+/*=========================
+WhatsApp Button
+==========================*/
+
+.whatsapp{
+    position: fixed;
+    bottom: 240px;
+    right: 20px;
+    z-index: 999;
+}
+
+.whatsapp img{
+    width: 80px;
+    height: 60px;
+    border-radius: 50%;
+    transition: 0.3s;
+}
+
+.whatsapp img:hover{
+    transform: scale(1.1);
+}
